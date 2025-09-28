@@ -1,0 +1,11 @@
+{
+	"title": "Revive",
+	"executable": "FortniteGame/Binaries/Win64/FortniteClient-Win64-Shipping.exe",
+	"productid": "atomic",
+	"sandboxid": "d3157c51fca74f52a28e29753bc32ff4",
+	"deploymentid": "4e8fbc989e794c16a271552593b0fa2d",
+	"requested_splash": "EasyAntiCheat/SplashScreen.png",
+	"wait_for_game_process_exit": "false",
+	"hide_bootstrapper": "true",
+	"hide_gui": "true"
+}
